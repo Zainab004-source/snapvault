@@ -1,0 +1,28 @@
+
+[
+    {
+        "name": "Mountain View",
+        "url": "photos/mountain.jpg"
+    },
+    {
+        "name": "Beautiful Beach",
+        "url": "photos/beach.jpg"
+    },
+    {
+        "name": "Green Forest",
+        "url": "photos/forest.jpg"
+    },
+    {
+        "name": "City Lights",
+        "url": "photos/city.jpg"
+    },
+    {
+        "name": "Sunset",
+        "url": "photos/sunset.jpg"
+    },
+    {
+        "name": "Nature",
+        "url": "photos/nature.jpg"
+    }
+]
+
