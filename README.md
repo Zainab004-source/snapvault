@@ -57,8 +57,8 @@ Amazon S3 static website hosting is the planned deployment platform for this pro
 SnapVault is deployed using Amazon S3 Static Website Hosting.
 
 - AWS Service:Amazon S3
-- Region:** us-east-1 (US East – N. Virginia)
-- Bucket:** snapvault-zainab004-20261229
+- Region: us-east-1 (US East – N. Virginia)
+- Bucket: snapvault-zainab004-20261229
 - Live Website: http://snapvault-zainab004-20261229.s3-website-us-east-1.amazonaws.com
 
  Live Website Screenshot
